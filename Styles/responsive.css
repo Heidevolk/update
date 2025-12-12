@@ -1,0 +1,706 @@
+/* ============================================
+   RESPONSIVE DESIGN - DISEÑO ADAPTATIVO
+   ============================================ */
+
+/* ===== 1. DISPOSITIVOS EXTRA GRANDES (1200px hacia abajo) ===== */
+@media (max-width: 1200px) {
+    /* CONTENEDOR PRINCIPAL */
+    .container {
+        max-width: 960px;
+    }
+    
+    /* TIPOGRAFÍA */
+    h1 {
+        font-size: 3rem;
+    }
+    
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    
+    /* NOMBRE CANDIDATO EN NAVBAR */
+    .candidate-name {
+        font-size: 1.6rem;
+    }
+    
+    .candidate-subtitle {
+        font-size: 0.85rem;
+    }
+    
+    /* LOGOS */
+    .party-logo {
+        height: 45px;
+    }
+    
+    .party-logo.main-candidate {
+        height: 50px;
+    }
+    
+    /* BOTONES HEADER */
+    .btn-header {
+        padding: 9px 16px;
+        font-size: 0.85rem;
+    }
+    
+    /* GRIDS SECCIONALES */
+    .compromiso-ejes,
+    .territorio-grid,
+    .metodos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== 2. TABLET GRANDE (992px hacia abajo) ===== */
+@media (max-width: 992px) {
+    /* CONTENEDOR PRINCIPAL */
+    .container {
+        max-width: 720px;
+    }
+    
+    /* ===== HEADER RESPONSIVE - NUEVO DISEÑO ===== */
+    #header {
+        padding: 10px 0;
+    }
+    
+    /* NAVBAR - CAMBIA A FLEX WRAP */
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    
+    /* LOGOS - CENTRADOS Y OCUPAN TODO EL ANCHO */
+    .coalition-logos {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 5px;
+        gap: 10px;
+    }
+    
+    .party-logo {
+        height: 40px;
+    }
+    
+    .party-logo.main-candidate {
+        height: 44px;
+        padding-left: 12px;
+        border-left-width: 2px;
+    }
+    
+    /* NOMBRE CANDIDATO - CENTRADO Y OCUPA TODO EL ANCHO */
+    .candidate-name-container {
+        order: 2;
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+    
+    .candidate-name {
+        font-size: 1.4rem;
+    }
+    
+    .candidate-subtitle {
+        font-size: 0.8rem;
+    }
+    
+    /* BOTONES HEADER - CENTRADOS */
+    .header-actions {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+    
+    .btn-header {
+        padding: 8px 15px;
+        font-size: 0.85rem;
+    }
+    
+    /* ===== HERO SECTION RESPONSIVE ===== */
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .hero-badge {
+        position: relative;
+        top: 0;
+        right: 0;
+        display: inline-block;
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    /* ===== SECCIONES CON GRID ===== */
+    .historia-content,
+    .seguridad-enfoque,
+    .vision-tecnologica,
+    .rhino-presentacion,
+    .rhino-accion,
+    .contacto-content {
+        grid-template-columns: 1fr;
+    }
+    
+    /* ===== GRIDS QUE CAMBIAN A UNA COLUMNA ===== */
+    .enfoque-principios,
+    .pilares-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .propuestas-grid-seguridad {
+        grid-template-columns: 1fr;
+    }
+    
+    .propuestas-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    
+    /* ===== FOOTER RESPONSIVE ===== */
+    .footer-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* ===== RHINOPOLÍ RESPONSIVE ===== */
+    .rhino-avatar-grande {
+        position: static;
+        margin-bottom: var(--spacing-xl);
+    }
+    
+    /* ===== DONACIONES RESPONSIVE ===== */
+    .donaciones-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .montos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .monto-btn.personalizado {
+        grid-column: span 2;
+    }
+    
+    /* ===== ELEMENTOS FLOTANTES ===== */
+    .rhino-avatar-floating {
+        width: 60px;
+        height: 60px;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .rhino-avatar-img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    #themeToggle {
+        bottom: 90px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+}
+
+/* ===== 3. TABLET PEQUEÑA (768px hacia abajo) ===== */
+@media (max-width: 768px) {
+    /* CONTENEDOR PRINCIPAL */
+    .container {
+        max-width: 540px;
+        padding: 0 15px;
+    }
+    
+    /* TIPOGRAFÍA */
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+    }
+    
+    .hero-title {
+        font-size: 2.8rem;
+    }
+    
+    /* ===== HEADER MÁS COMPACTO ===== */
+    .navbar {
+        gap: 10px;
+    }
+    
+    .coalition-logos {
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+    
+    .party-logo {
+        height: 36px;
+    }
+    
+    .party-logo.main-candidate {
+        height: 38px;
+        padding-left: 8px;
+        border-left-width: 1px;
+    }
+    
+    /* NOMBRE CANDIDATO MÁS PEQUEÑO */
+    .candidate-name {
+        font-size: 1.2rem;
+    }
+    
+    .candidate-subtitle {
+        font-size: 0.75rem;
+    }
+    
+    /* ===== BOTONES HEADER - COMPACTOS ===== */
+    .header-actions {
+        gap: 6px;
+    }
+    
+    .btn-header {
+        padding: 7px 12px;
+        font-size: 0.8rem;
+    }
+    
+    /* ===== TÍTULOS NUMERADOS ===== */
+    .title-number {
+        position: relative;
+        left: 0;
+        top: 0;
+        transform: none;
+        display: block;
+        margin-bottom: 10px;
+        font-size: 4rem;
+    }
+    
+    /* ===== HERO ACTIONS - COLUMNA ===== */
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    /* ===== IMAGEN HERO ===== */
+    .image-frame {
+        transform: none;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    /* ===== SECCIONES - MENOS PADDING ===== */
+    .section {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    /* ===== PROPUESTAS - UNA COLUMNA ===== */
+    .propuestas-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* ===== FILTRO PROPUESTAS - SCROLL HORIZONTAL ===== */
+    .categorias-filtro {
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 10px;
+    }
+    
+    .categoria-btn {
+        white-space: nowrap;
+    }
+    
+    /* ===== FOOTER - UNA COLUMNA ===== */
+    .footer-info {
+        grid-template-columns: 1fr;
+    }
+    
+    .coalicion-logos-footer {
+        gap: var(--spacing-md);
+    }
+    
+    .partido-logo-footer img {
+        height: 40px;
+    }
+    
+    /* ===== RHINOPOLÍ - UNA COLUMNA ===== */
+    .rhino-caracteristicas {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ===== 4. MÓVIL GRANDE (576px hacia abajo) ===== */
+@media (max-width: 576px) {
+    /* VARIABLES DE ESPACIADO MÁS PEQUEÑAS */
+    :root {
+        --spacing-xl: 2rem;
+        --spacing-lg: 1.5rem;
+        --spacing-md: 1rem;
+        --spacing-sm: 0.75rem;
+    }
+    
+    /* CONTENEDOR PRINCIPAL */
+    .container {
+        padding: 0 10px;
+    }
+    
+    /* TIPOGRAFÍA MÓVIL */
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .slogan {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .title-number {
+        font-size: 3rem;
+    }
+    
+    /* ===== HEADER MÓVIL PEQUEÑO ===== */
+    .coalition-logos {
+        gap: 5px;
+        margin-bottom: 8px;
+    }
+    
+    .party-logo {
+        height: 32px;
+    }
+    
+    .party-logo.main-candidate {
+        height: 34px;
+        padding-left: 6px;
+    }
+    
+    /* NOMBRE CANDIDATO MÓVIL */
+    .candidate-name {
+        font-size: 1.1rem;
+        line-height: 1.1;
+    }
+    
+    .candidate-subtitle {
+        font-size: 0.7rem;
+        margin-top: 3px;
+    }
+    
+    /* BOTONES HEADER MÓVIL */
+    .btn-header {
+        padding: 6px 10px;
+        font-size: 0.75rem;
+    }
+    
+    /* ===== CARDS - MENOS PADDING ===== */
+    .info-card,
+    .propuesta-card,
+    .eje-card,
+    .region-card,
+    .metodo-card,
+    .contacto-card,
+    .form-card {
+        padding: var(--spacing-md);
+    }
+    
+    /* ===== EXPERIENCIA TECNOLÓGICA ===== */
+    .exp-item-detallada {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .exp-icon-grande {
+        margin: 0 auto var(--spacing-md);
+    }
+    
+    /* ===== GRIDS QUE CAMBIAN A UNA COLUMNA ===== */
+    .compromiso-ejes,
+    .territorio-grid,
+    .metodos-grid,
+    .enfoque-principios,
+    .vision-metas {
+        grid-template-columns: 1fr;
+    }
+    
+    /* ===== REDES SOCIALES ===== */
+    .redes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* ===== DONACIONES MÓVIL ===== */
+    .montos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .monto-btn.personalizado {
+        grid-column: span 1;
+    }
+    
+    .metodos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .qr-placeholder {
+        width: 150px;
+        height: 150px;
+        font-size: 3rem;
+    }
+}
+
+/* ===== 5. MÓVIL PEQUEÑO (400px hacia abajo) ===== */
+@media (max-width: 400px) {
+    /* ===== HEADER MUY COMPACTO ===== */
+    .coalition-logos {
+        gap: 3px;
+        margin-bottom: 5px;
+    }
+    
+    .party-logo {
+        height: 28px;
+    }
+    
+    .party-logo.main-candidate {
+        height: 30px;
+        padding-left: 4px;
+    }
+    
+    /* NOMBRE CANDIDATO MUY PEQUEÑO */
+    .candidate-name {
+        font-size: 1rem;
+    }
+    
+    .candidate-subtitle {
+        font-size: 0.65rem;
+    }
+    
+    /* BOTONES HEADER MUY COMPACTOS */
+    .btn-header {
+        padding: 5px 8px;
+        font-size: 0.7rem;
+    }
+    
+    /* ===== BOTONES PROPUESTAS ===== */
+    .categoria-btn {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+    
+    /* ===== REDES SOCIALES - UNA COLUMNA ===== */
+    .redes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* ===== ELEMENTOS FLOTANTES MÁS PEQUEÑOS ===== */
+    .rhino-avatar-floating {
+        width: 50px;
+        height: 50px;
+        bottom: 15px;
+        right: 15px;
+    }
+    
+    .rhino-avatar-img {
+        width: 30px;
+        height: 30px;
+    }
+    
+    #themeToggle {
+        bottom: 75px;
+        right: 15px;
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+}
+
+/* ============================================
+   DISPOSITIVOS ESPECIALES
+   ============================================ */
+
+/* ===== 6. ALTA RESOLUCIÓN (RETINA DISPLAY) ===== */
+@media (min-resolution: 192dpi) and (min-width: 992px) {
+    .hero {
+        background-attachment: fixed;
+    }
+}
+
+/* ===== 7. ORIENTACIÓN HORIZONTAL (LANDSCAPE) ===== */
+@media (max-height: 600px) and (orientation: landscape) {
+    .hero {
+        min-height: 120vh;
+        padding-top: 70px;
+    }
+    
+    /* HEADER COMPACTO EN LANDSCAPE */
+    .navbar {
+        flex-wrap: nowrap;
+        gap: 10px;
+    }
+    
+    .coalition-logos {
+        flex: 0 0 auto;
+        width: auto;
+        margin-bottom: 0;
+        gap: 5px;
+    }
+    
+    .party-logo {
+        height: 30px;
+    }
+    
+    .party-logo.main-candidate {
+        height: 32px;
+    }
+    
+    .candidate-name {
+        font-size: 0.9rem;
+    }
+    
+    .candidate-subtitle {
+        display: none;
+    }
+    
+    .header-actions {
+        flex: 0 0 auto;
+        width: auto;
+    }
+    
+    .btn-header {
+        padding: 5px 8px;
+        font-size: 0.7rem;
+    }
+    
+    /* ===== ELEMENTOS FLOTANTES AJUSTADOS ===== */
+    .rhino-avatar-floating {
+        bottom: 10px;
+        right: 10px;
+        width: 45px;
+        height: 45px;
+    }
+    
+    .rhino-avatar-img {
+        width: 25px;
+        height: 25px;
+    }
+    
+    #themeToggle {
+        bottom: 65px;
+        right: 10px;
+        width: 35px;
+        height: 35px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ============================================
+   IMPRESIÓN
+   ============================================ */
+
+/* ===== 8. ESTILOS DE IMPRESIÓN ===== */
+@media print {
+    /* OCULTAR ELEMENTOS NO NECESARIOS */
+    .rhino-avatar-floating,
+    #themeToggle,
+    .btn-header,
+    .scroll-down,
+    .hero-background,
+    .hero-badge,
+    .photo-badge,
+    .categorias-filtro,
+    .btn {
+        display: none !important;
+    }
+    
+    /* ESTILOS BÁSICOS DE IMPRESIÓN */
+    body {
+        background: white !important;
+        color: black !important;
+        font-size: 12pt !important;
+    }
+    
+    .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+    }
+    
+    .section {
+        padding: 20px 0 !important;
+        page-break-inside: avoid;
+    }
+    
+    /* HEADER IMPRESO */
+    #header {
+        position: static !important;
+        background: white !important;
+        border-bottom: 1px solid #ccc !important;
+    }
+    
+    .coalition-logos {
+        justify-content: left !important;
+    }
+    
+    .party-logo {
+        filter: grayscale(100%) !important;
+        height: 30px !important;
+    }
+    
+    .candidate-name {
+        color: black !important;
+        font-size: 14pt !important;
+    }
+    
+    .candidate-subtitle {
+        color: #666 !important;
+    }
+    
+    /* ENLACES IMPRESOS */
+    a {
+        color: black !important;
+        text-decoration: underline !important;
+    }
+    
+    /* TÍTULOS IMPRESOS */
+    .section-title {
+        color: black !important;
+    }
+    
+    .title-number {
+        color: rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    /* OPTIMIZAR LAYOUT PARA IMPRESIÓN */
+    .hero-content,
+    .historia-content,
+    .contacto-content {
+        grid-template-columns: 1fr !important;
+    }
+    
+    /* TIMELINE IMPRESO */
+    .timeline::before {
+        background: #ccc !important;
+    }
+    
+    .timeline-item::before {
+        background: #333 !important;
+        border-color: white !important;
+    }
+}
